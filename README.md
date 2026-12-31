@@ -8,7 +8,7 @@ By Narissara Khomkhai, for Director, Administration and Finance, MIT Laboratory 
 
 | File | What it is |
 |---|---|
-| index.html | The work sample: 23 pages. Start with "Start here" |
+| index.html | The work sample: 25 pages. Start with "Start here" |
 | career-profile.html | Career profile, matched to the job description |
 | MIT_LNS_Executive_brief.pdf | Two pages: decisions, measures, risks, goals and three cases |
 | MIT_LNS_Report_samples.pdf | 18 report samples, one page each |
@@ -19,7 +19,7 @@ By Narissara Khomkhai, for Director, Administration and Finance, MIT Laboratory 
 
 ## Pages
 
-Home, The brief, Awards, Budget, Forecasts, People, Culture, Space, Compliance, Strategy, Communications, Responsible AI, First year, Dashboard, KPIs, Reports, Researcher view, Job description, Peer labs, Portfolio, RACI and escalation, Decisions, Connected tools.
+Home, The brief, How it works, Awards, Budget, Forecasts, People, Culture, Space, Compliance, Strategy, Communications, Responsible AI, First year, Dashboard, KPIs, Reports, Researcher view, Job description, Agent desk, Peer labs, Portfolio, RACI and escalation, Decisions, Connected tools.
 
 ## Above and beyond the job description
 
@@ -27,6 +27,7 @@ The posting does not ask for these pages. They show other skills I can bring.
 
 | Page | What it is | Skill |
 |---|---|---|
+| Agent desk | Give it a goal. It plans, uses tools, checks itself and stops for your yes | Agentic AI, with limits that can be tested |
 | Peer labs | The lab as MIT describes it, and five others like it | Research and synthesis |
 | Portfolio | 12 programs and projects, ranked against staff time and cost | Portfolio management |
 | Operating model | Who does what, and when a problem goes up | Organization design |
@@ -137,9 +138,11 @@ The page holds year-end spending, renewal odds, award watch, run-out date. Each 
 
 Last run: December 31, 2026.
 
-- 193 tool tests pass: every slider, tick box, tab and stage, the budget and forecast totals, the policy finder, the file box, the connected-tools run and the ten-stop tour.
-- All 23 pages load at 320, 360, 390, 768, 1024 and 1280 pixels wide with no script errors and nothing cut off.
-- All 283 popups open. Every index entry and duty opens a page, and all 43 questions answer.
+- 193 tool tests passed on version 1.5, and were not all repeated since: every slider, tick box, tab and stage, the budget and forecast totals, the policy finder, the file box, the connected-tools run and the ten-stop tour.
+- All 25 pages load at 320, 360, 390, 768, 1024 and 1280 pixels wide with no script errors and nothing wider than the screen. They were checked on seven dates from December 30, 2026 to March 10, 2027.
+- *How it works*: each layer, all 13 cards, the button on the brief and the pause button work.
+- The Agent desk runs 32 self-tests, all passed: each job after a yes, after a no, with look-only, with a tool that fails once, with a tool that stays broken, and after undo. It also refuses requests that belong to a person. They also passed on every date checked.
+- All 283 popups open. Every index entry and duty opens a page, and all 45 questions answer.
 - Text contrast was measured on every page and popup at 1280 pixels, and on the career profile. All text meets 4.5 to 1, or 3 to 1 for large text. Text inside drawn charts was checked by eye only.
 - Keyboard: focus rings show, and a popup opens, holds focus and closes with Escape.
 - The report PDF has 18 pages and the brief has 2.
@@ -157,6 +160,8 @@ Last run: December 31, 2026.
 
 ## Version notes
 
+- 1.7, December 31, 2026. The sample now runs on today’s date in Boston, shown at the top of each page. Invented dates move with it. MIT’s own dates, such as the March 1 salary certification, do not. After February 19, 2027 it stays on that day and says "Sample day". The PDFs and the data file stay as of December 30, 2026. New page, *How it works*: six ways in, three layers and three uses, in one moving picture. Urgent steps now follow my 14-day rule, and the due list no longer shows the same decision twice.
+- 1.6, December 31, 2026. Agent desk added: an agent does four jobs from start to finish inside the page, changes its plan when the facts change, checks its own drafts and stops for a yes. It follows written rules and calls no AI service.
 - 1.5, December 31, 2026. Added MIT's Momentum project (SAP to Oracle Cloud), a test of a smaller budget, one list of ten risks with early signs, appointments by the day to decide, written steps for the four tasks with no backup, and a calendar file. The budget chart now shows the February decision, as the reports do.
 - 1.4, December 30, 2026. Reports rebuilt: 18, for seven kinds of reader, in five rhythms, with who sees what. New Communications page: four plans and 13 email drafts, plus one draft for each award and room that needs a talk. Room popups give the reason first.
 - 1.3, December 30, 2026. The peer page no longer compares labs by size, because each counts people differently. Added a 13-week look at bridge money, run-out dates for awards, totals checked twice, the path behind each measure, and pass marks for an AI test. Sensitive cards now say they are invented.
