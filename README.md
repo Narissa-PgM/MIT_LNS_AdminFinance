@@ -8,7 +8,7 @@ By Narissara Khomkhai, for Director, Administration and Finance, MIT Laboratory 
 
 | File | What it is |
 |---|---|
-| index.html | The work sample: 21 pages. Start with "Start here" |
+| index.html | The work sample: 22 pages. Start with "Start here" |
 | career-profile.html | Career profile, matched to the job description |
 | MIT_LNS_Executive_brief.pdf | Two pages: decisions, measures, risks, goals and three cases |
 | MIT_LNS_Report_samples.pdf | 10 report samples, one page each |
@@ -19,7 +19,7 @@ By Narissara Khomkhai, for Director, Administration and Finance, MIT Laboratory 
 
 ## Pages
 
-Home, The brief, Awards, Budget, Forecasts, People, Space, Compliance, Strategy, Responsible AI, First year, Dashboard, KPIs, Reports, Researcher view, Job description, Peer labs, Portfolio, RACI and escalation, Decisions, Connected tools.
+Home, The brief, Awards, Budget, Forecasts, People, Culture, Space, Compliance, Strategy, Responsible AI, First year, Dashboard, KPIs, Reports, Researcher view, Job description, Peer labs, Portfolio, RACI and escalation, Decisions, Connected tools.
 
 ## Above and beyond the job description
 
@@ -37,7 +37,7 @@ The posting does not ask for these pages. They show other skills I can bring.
 
 | Duty in the job description | Page |
 |---|---|
-| Build a respectful, inclusive culture | Strategy |
+| Build a respectful, inclusive culture | Culture |
 | Lead operations and strategy with the Faculty Director | Dashboard |
 | Work with the Dean’s office and other units | Strategy |
 | Lead change, and communicate it well | Strategy |
@@ -52,7 +52,7 @@ The posting does not ask for these pages. They show other skills I can bring.
 | Give people the space, tools and training they need | Space |
 | Balance workload | People |
 | Set shared goals for staff and faculty | People |
-| Give staff a voice on equity and belonging | People |
+| Give staff a voice on equity and belonging | Culture |
 | Recruit and keep good people | People |
 | Recognize good work | People |
 | Handle personnel issues | People |
@@ -101,16 +101,22 @@ The page holds year-end spending, renewal odds, award watch. Each has a model ca
 
 ## Sources
 
+- https://airc.nist.gov/airmf-resources/airmf/5-sec-core/
 - https://coi.mit.edu/conflicts-commitment-coc-opa/outside-professional-activities-opa-guidance
 - https://cyclotron.tamu.edu/
 - https://developer.monday.com/api-reference/docs/mondaycom-mcp
 - https://developers.asana.com/docs/using-asanas-mcp-server
 - https://docs.slack.dev/ai/slack-mcp-server/
 - https://ehs.mit.edu/lab-research-program/inspections-level-i-and-level-ii/
+- https://facultygovernance.mit.edu/sites/default/files/2024_QoL_Major_Takeaways_AdministrativeStaffMeeting.pdf
+- https://infoprotect.mit.edu/risk-classifications/
 - https://ist.mit.edu/ai-guidance
+- https://news.mit.edu/2026/jesse-thaler-named-director-laboratory-nuclear-science-0707
 - https://physics.mit.edu/wp-content/uploads/2024/09/2024-Physics-Finance-Policies.pdf
 - https://policies.mit.edu/node/386
 - https://ras.mit.edu/facilities-and-administrative-fa-rates
+- https://research.mit.edu/security-integrity-and-compliance/export-control/export-control-and-scholarly-activities/international-shipping
+- https://research.mit.edu/security-integrity-and-compliance/export-control/export-control-and-scholarly-activities/organizing-mit-workshop-or-conference
 - https://support.atlassian.com/atlassian-rovo-mcp-server/docs/supported-tools/
 - https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/
 - https://tunl.duke.edu/about
@@ -126,8 +132,8 @@ The page holds year-end spending, renewal odds, award watch. Each has a model ca
 
 Last run: December 30, 2026.
 
-- 120 tool tests pass: every slider, tick box, tab and stage, the budget and forecast totals, the policy finder, the file box, the connected-tools run and the ten-stop tour.
-- All 21 pages load at 320, 360, 390, 768, 1024 and 1280 pixels wide with no script errors and nothing cut off.
+- 157 tool tests pass: every slider, tick box, tab and stage, the budget and forecast totals, the policy finder, the file box, the connected-tools run and the ten-stop tour.
+- All 22 pages load at 320, 360, 390, 768, 1024 and 1280 pixels wide with no script errors and nothing cut off.
 - All 223 popups open. Every index entry and duty opens a page, and all 29 questions answer.
 - Text contrast was measured on every page and popup at 1280 pixels, and on the career profile. All text meets 4.5 to 1, or 3 to 1 for large text. Text inside drawn charts was checked by eye only.
 - Keyboard: focus rings show, and a popup opens, holds focus and closes with Escape.
@@ -140,10 +146,13 @@ Last run: December 30, 2026.
 - The who-does-what chart, the three goals, the project gates and the three cases are proposals.
 - Renewal chances, staff days, project costs and option scores are my estimates.
 - The 3%, 15% and 30-day limits are my own working rules. MIT and each sponsor set the real ones.
+- The culture and AI goals, the eight-answer privacy rule and the health check limits are my proposals. The practice answers and weekly use are invented.
 - A staff day is the invented staff budget divided by twelve people and 230 days.
 
 ## Version notes
 
+- 1.2, December 30, 2026. Added the new Faculty Director and what is next, work with other countries under MIT Export Control, events from start to finish, and what happens when a job opens.
+- 1.1, December 30, 2026. Responsible AI rebuilt: a data gate using MIT's risk levels, four starting questions, a health check and five numbers. New Culture page: a voice loop, five short questions and MIT's survey as the comparison. All links use full addresses.
 - 1.0, December 30, 2026. First version.
 
 ## Copyright and license
