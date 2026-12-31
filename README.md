@@ -8,10 +8,10 @@ By Narissara Khomkhai, for Director, Administration and Finance, MIT Laboratory 
 
 | File | What it is |
 |---|---|
-| index.html | The work sample: 22 pages. Start with "Start here" |
+| index.html | The work sample: 23 pages. Start with "Start here" |
 | career-profile.html | Career profile, matched to the job description |
 | MIT_LNS_Executive_brief.pdf | Two pages: decisions, measures, risks, goals and three cases |
-| MIT_LNS_Report_samples.pdf | 10 report samples, one page each |
+| MIT_LNS_Report_samples.pdf | 18 report samples, one page each |
 | lns-awards-invented.csv | The 64 invented awards behind the money pages |
 | DATA_DICTIONARY.md | Every column and measure, with its meaning |
 | LICENSE.txt | Copyright and what is allowed |
@@ -19,7 +19,7 @@ By Narissara Khomkhai, for Director, Administration and Finance, MIT Laboratory 
 
 ## Pages
 
-Home, The brief, Awards, Budget, Forecasts, People, Culture, Space, Compliance, Strategy, Responsible AI, First year, Dashboard, KPIs, Reports, Researcher view, Job description, Peer labs, Portfolio, RACI and escalation, Decisions, Connected tools.
+Home, The brief, Awards, Budget, Forecasts, People, Culture, Space, Compliance, Strategy, Communications, Responsible AI, First year, Dashboard, KPIs, Reports, Researcher view, Job description, Peer labs, Portfolio, RACI and escalation, Decisions, Connected tools.
 
 ## Above and beyond the job description
 
@@ -40,7 +40,7 @@ The posting does not ask for these pages. They show other skills I can bring.
 | Build a respectful, inclusive culture | Culture |
 | Lead operations and strategy with the Faculty Director | Dashboard |
 | Work with the Dean’s office and other units | Strategy |
-| Lead change, and communicate it well | Strategy |
+| Lead change, and communicate it well | Communications |
 | Build support for new ideas | Strategy |
 | Hold regular staff meetings | Strategy |
 | Lead new finance, payroll and personnel systems | Strategy |
@@ -132,17 +132,18 @@ The page holds year-end spending, renewal odds, award watch, run-out date. Each 
 
 Last run: December 30, 2026.
 
-- 168 tool tests pass: every slider, tick box, tab and stage, the budget and forecast totals, the policy finder, the file box, the connected-tools run and the ten-stop tour.
-- All 22 pages load at 320, 360, 390, 768, 1024 and 1280 pixels wide with no script errors and nothing cut off.
-- All 223 popups open. Every index entry and duty opens a page, and all 29 questions answer.
+- 180 tool tests pass: every slider, tick box, tab and stage, the budget and forecast totals, the policy finder, the file box, the connected-tools run and the ten-stop tour.
+- All 23 pages load at 320, 360, 390, 768, 1024 and 1280 pixels wide with no script errors and nothing cut off.
+- All 270 popups open. Every index entry and duty opens a page, and all 40 questions answer.
 - Text contrast was measured on every page and popup at 1280 pixels, and on the career profile. All text meets 4.5 to 1, or 3 to 1 for large text. Text inside drawn charts was checked by eye only.
 - Keyboard: focus rings show, and a popup opens, holds focus and closes with Escape.
-- The report PDF has 10 pages and the brief has 2.
+- The report PDF has 18 pages and the brief has 2.
 - All 20 source links answered on December 30, 2026.
 - Not tested: Safari, Firefox and a screen reader.
 
 ## What is my judgment, not fact
 
+- Report dates, who sees which report, the plans and the email drafts are my proposals. Nothing is sent from the page.
 - The who-does-what chart, the three goals, the project gates and the three cases are proposals.
 - Renewal chances, staff days, project costs and option scores are my estimates.
 - The 3%, 15% and 30-day limits are my own working rules. MIT and each sponsor set the real ones.
@@ -151,6 +152,7 @@ Last run: December 30, 2026.
 
 ## Version notes
 
+- 1.4, December 30, 2026. Reports rebuilt: 18, for seven kinds of reader, in five rhythms, with who sees what. New Communications page: four plans and 13 email drafts, plus one draft for each award and room that needs a talk. Room popups give the reason first.
 - 1.3, December 30, 2026. The peer page no longer compares labs by size, because each counts people differently. Added a 13-week look at bridge money, run-out dates for awards, totals checked twice, the path behind each measure, and pass marks for an AI test. Sensitive cards now say they are invented.
 - 1.2, December 30, 2026. Added the new Faculty Director and what is next, work with other countries under MIT Export Control, events from start to finish, and what happens when a job opens.
 - 1.1, December 30, 2026. Responsible AI rebuilt: a data gate using MIT's risk levels, four starting questions, a health check and five numbers. New Culture page: a voice loop, five short questions and MIT's survey as the comparison. All links use full addresses.
