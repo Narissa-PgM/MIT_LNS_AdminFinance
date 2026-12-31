@@ -93,7 +93,7 @@ The posting does not ask for these pages. They show other skills I can bring.
 
 ## Forecasts
 
-The page holds year-end spending, renewal odds, award watch. Each has a model card on the Forecasts page.
+The page holds year-end spending, renewal odds, award watch, run-out date. Each has a model card on the Forecasts page.
 
 - Year-end spending was checked against two past years. It missed by 0.7% on average. "Same as last year" missed by 2.2%.
 - The renewal odds are my guess and are not checked. There is no history to test them against.
@@ -132,7 +132,7 @@ The page holds year-end spending, renewal odds, award watch. Each has a model ca
 
 Last run: December 30, 2026.
 
-- 157 tool tests pass: every slider, tick box, tab and stage, the budget and forecast totals, the policy finder, the file box, the connected-tools run and the ten-stop tour.
+- 168 tool tests pass: every slider, tick box, tab and stage, the budget and forecast totals, the policy finder, the file box, the connected-tools run and the ten-stop tour.
 - All 22 pages load at 320, 360, 390, 768, 1024 and 1280 pixels wide with no script errors and nothing cut off.
 - All 223 popups open. Every index entry and duty opens a page, and all 29 questions answer.
 - Text contrast was measured on every page and popup at 1280 pixels, and on the career profile. All text meets 4.5 to 1, or 3 to 1 for large text. Text inside drawn charts was checked by eye only.
@@ -151,6 +151,7 @@ Last run: December 30, 2026.
 
 ## Version notes
 
+- 1.3, December 30, 2026. The peer page no longer compares labs by size, because each counts people differently. Added a 13-week look at bridge money, run-out dates for awards, totals checked twice, the path behind each measure, and pass marks for an AI test. Sensitive cards now say they are invented.
 - 1.2, December 30, 2026. Added the new Faculty Director and what is next, work with other countries under MIT Export Control, events from start to finish, and what happens when a job opens.
 - 1.1, December 30, 2026. Responsible AI rebuilt: a data gate using MIT's risk levels, four starting questions, a health check and five numbers. New Culture page: a voice loop, five short questions and MIT's survey as the comparison. All links use full addresses.
 - 1.0, December 30, 2026. First version.
