@@ -85,8 +85,8 @@ The posting does not ask for these pages. They show other skills I can bring.
 | Seven years in management at a university or in research administration | In my career profile | Associate Director at UAMS for eight years, then Assistant Director at Phillips Academy |
 | Supervising, recruiting and reviewing staff | In my career profile | Three staff at UAMS and three at Phillips Academy. Not yet a team of twelve |
 | Finance and HR systems, databases and spreadsheets | In my career profile | Raiser’s Edge, Ellucian Advance and Agilon, and a records pilot at Harvard FAS |
-| Accounting principles | In my career profile | Monthly ledger reconciliation across two foundations |
-| Administration with federal, corporate and foundation sponsors | In my career profile | Grant budgets, salary splits and sponsor reports, as a program specialist at UAMS |
+| Accounting principles | In my career profile | Monthly ledger reconciliation across two foundations, and budget planning support |
+| Administration with federal, corporate and foundation sponsors | In my career profile | Grant budgets, salary splits and sponsor reports at UAMS, and grants tracked across Harvard FAS |
 | Master’s degree (preferred) | A gap, said plainly | I do not hold one |
 | MIT systems: SAP, Kuali Coeus, Roles Database (preferred) | A gap, said plainly | I have not used them. I have learned three other record systems at work |
 | Agentic AI and its responsible use (preferred) | Shown in this sample | Agents with a person in charge, a policy finder and connected tools |
