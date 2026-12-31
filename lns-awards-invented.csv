@@ -1,0 +1,65 @@
+﻿award_id,area,sponsor,yearly_plan_k,award_size_k,spent_k,promised_k,monthly_k,end_date,forecast_k,difference_k,people,salary_certified,status
+A01,Theory,DOE Office of Science,340,1360,1219,9,28.3,2027-10-01,1483,123,2,yes,Will overspend
+A02,Particle physics,DOE Office of Science,260,780,508,15,21.7,2028-03-01,827,47,2,yes,Will overspend
+A03,Nuclear physics,Industry,450,2250,2083,2,37.5,2027-12-01,2498,248,3,yes,Will overspend
+A04,Particle physics,Industry,620,1860,1249,65,51.7,2027-04-01,1469,-391,4,yes,Will leave money unspent
+A05,Particle physics,DOE Office of Science,340,1020,606,7,28.3,2027-06-01,755,-265,2,yes,Will leave money unspent
+A06,Theory,DOE Office of Science,450,1350,921,36,37.5,2027-05-02,1107,-243,3,no,Will leave money unspent
+A07,AI and physics,DOE Office of Science,250,750,504,10,20.8,2027-10-01,701,-49,1,yes,Sponsor report overdue
+A08,AI and physics,DOE Office of Science,420,1260,715,18,35,2028-01-31,1188,-72,2,yes,Sponsor report overdue
+A09,Nuclear physics,National Science Foundation,850,3400,1951,69,70.8,2028-07-31,3365,-35,5,yes,Sponsor report overdue
+A10,Nuclear physics,DOE Office of Science,40,640,627,0,0,2026-08-31,627,-13,1,yes,Closeout late
+A11,Particle physics,DOE Office of Science,40,420,412,0,0,2026-08-01,412,-8,1,yes,Closeout late
+A12,Nuclear physics,Industry,40,880,862,0,0,2026-07-17,862,-18,1,yes,Closeout late
+A13,Nuclear physics,Industry,1400,4200,3532,8,116.7,2027-06-01,4124,-76,8,yes,Ends within six months
+A14,Theory,DOE Office of Science,900,3600,3043,71,75,2027-07-02,3564,-36,5,yes,Ends within six months
+A15,Particle physics,Other federal,620,1860,1696,8,51.7,2027-03-02,1807,-53,4,yes,Ends within six months
+A16,Theory,DOE Office of Science,450,2250,2013,28,37.5,2027-04-01,2154,-96,3,yes,Ends within six months
+A17,Bates engineering,DOE Office of Science,340,1020,880,9,28.3,2027-04-01,974,-46,2,yes,Ends within six months
+A18,Theory,National Science Foundation,340,1360,1218,9,28.3,2027-05-02,1340,-20,2,no,Ends within six months
+A19,Theory,Foundation,260,1300,1177,11,21.7,2027-06-01,1297,-3,2,yes,Ends within six months
+A20,Theory,DOE Office of Science,420,1260,658,20,35,2028-03-01,1168,-92,2,yes,On plan
+A21,AI and physics,DOE Office of Science,580,1740,532,23,48.3,2028-10-31,1618,-122,3,yes,On plan
+A22,Particle physics,DOE Office of Science,850,3400,2574,11,70.8,2027-10-31,3293,-107,5,yes,On plan
+A23,Plasma physics,Foundation,250,1250,588,17,20.8,2029-07-01,1229,-21,1,yes,On plan
+A24,Nuclear physics,DOE Office of Science,320,960,529,34,26.7,2028-04-01,964,4,2,yes,On plan
+A25,Particle physics,DOE Office of Science,320,1280,935,2,26.7,2027-10-31,1204,-76,2,yes,On plan
+A26,Bates engineering,DOE Office of Science,320,960,426,10,26.7,2028-07-31,943,-17,2,yes,On plan
+A27,Particle physics,Industry,580,2320,1345,18,48.3,2028-05-01,2136,-184,3,yes,On plan
+A28,Theory,DOE Office of Science,250,750,456,11,20.8,2028-01-31,737,-13,1,yes,On plan
+A29,Nuclear physics,Foundation,250,1250,686,27,20.8,2029-01-30,1233,-17,1,yes,On plan
+A30,AI and physics,DOE Office of Science,420,2100,720,10,35,2030-05-02,2130,30,2,yes,On plan
+A31,Bates engineering,National Science Foundation,250,750,332,29,20.8,2028-05-31,715,-35,1,yes,On plan
+A32,Nuclear physics,National Science Foundation,850,2550,932,4,70.8,2028-08-31,2352,-198,5,yes,On plan
+A33,Theory,DOE Office of Science,580,1740,548,43,48.3,2028-09-30,1605,-135,3,yes,On plan
+A34,AI and physics,DOE Office of Science,580,1740,1025,3,48.3,2028-04-01,1753,13,3,no,On plan
+A35,Theory,Industry,420,1260,604,20,35,2028-07-01,1254,-6,2,yes,On plan
+A36,Nuclear physics,National Science Foundation,250,1250,484,25,20.8,2029-12-31,1258,8,1,yes,On plan
+A37,Particle physics,DOE Office of Science,420,1260,869,28,35,2027-09-01,1177,-83,2,yes,On plan
+A38,Particle physics,DOE Office of Science,420,1680,552,47,35,2029-08-01,1684,4,2,yes,On plan
+A39,Nuclear physics,DOE Office of Science,320,960,425,23,26.7,2028-07-31,955,-5,2,yes,On plan
+A40,Particle physics,Other federal,170,680,323,14,14.2,2028-11-30,664,-16,1,yes,On plan
+A41,Bates engineering,DOE Office of Science,420,1680,546,31,35,2029-06-01,1592,-88,2,yes,On plan
+A42,Nuclear physics,Foundation,170,510,325,13,14.2,2027-12-01,494,-16,1,yes,On plan
+A43,Theory,Industry,420,2100,369,0,35,2030-10-01,1944,-156,2,yes,On plan
+A44,Theory,DOE Office of Science,320,960,380,27,26.7,2028-07-31,914,-46,2,yes,On plan
+A45,Bates engineering,Other federal,1350,6750,1212,132,112.5,2030-10-31,6519,-231,8,yes,On plan
+A46,Nuclear physics,DOE Office of Science,850,3400,1873,53,70.8,2028-05-31,3130,-270,5,yes,On plan
+A47,Plasma physics,DOE Office of Science,420,1260,953,4,35,2027-09-01,1237,-23,2,yes,On plan
+A48,Particle physics,National Science Foundation,580,2900,1702,47,48.3,2028-08-31,2715,-185,3,yes,On plan
+A49,Theory,Other federal,320,1600,944,26,26.7,2028-07-31,1477,-123,2,no,On plan
+A50,Theory,DOE Office of Science,580,1740,1112,31,48.3,2027-12-01,1674,-66,3,yes,On plan
+A51,Bates engineering,DOE Office of Science,420,2100,1563,42,35,2028-03-01,2095,-5,2,yes,On plan
+A52,Nuclear physics,National Science Foundation,320,1600,687,34,26.7,2029-10-01,1602,2,2,yes,On plan
+A53,Nuclear physics,DOE Office of Science,580,2320,835,47,48.3,2029-03-01,2138,-182,3,yes,On plan
+A54,AI and physics,DOE Office of Science,850,2550,1000,10,70.8,2028-10-31,2568,18,5,yes,On plan
+A55,Nuclear physics,DOE Office of Science,850,4250,3316,98,70.8,2027-09-01,3980,-270,5,yes,On plan
+A56,Particle physics,DOE Office of Science,250,1000,599,1,20.8,2028-07-31,995,-5,1,yes,On plan
+A57,Plasma physics,DOE Office of Science,420,2100,1011,41,35,2029-05-01,2032,-68,2,yes,On plan
+A58,Particle physics,DOE Office of Science,320,960,741,10,26.7,2027-09-01,965,5,2,yes,On plan
+A59,Nuclear physics,Foundation,170,510,317,1,14.2,2028-01-31,503,-7,1,yes,On plan
+A60,Theory,DOE Office of Science,320,1600,959,37,26.7,2028-10-31,1583,-17,2,yes,On plan
+A61,Bates engineering,DOE Office of Science,850,2550,1596,31,70.8,2027-12-31,2477,-73,5,yes,On plan
+A62,Particle physics,DOE Office of Science,250,750,440,20,20.8,2028-03-01,751,1,1,yes,On plan
+A63,Plasma physics,DOE Office of Science,1320,3960,2361,146,110,2027-12-01,3717,-243,8,yes,On plan
+A64,Nuclear physics,DOE Office of Science,420,2100,1039,49,35,2029-04-01,2033,-67,2,yes,On plan

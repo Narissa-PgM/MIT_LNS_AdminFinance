@@ -1,0 +1,151 @@
+# MIT LNS administration and finance work sample
+
+By Narissara Khomkhai, for Director, Administration and Finance, MIT Laboratory for Nuclear Science (MIT job 26366).
+
+**This is a work sample, not an official MIT page.** Awards, money, rooms, people counts and goals are invented. Facts about MIT and the peer labs come from the public pages listed under Sources.
+
+## What is in this folder
+
+| File | What it is |
+|---|---|
+| index.html | The work sample: 21 pages. Start with "Start here" |
+| career-profile.html | Career profile, matched to the job description |
+| MIT_LNS_Executive_brief.pdf | Two pages: decisions, measures, risks, goals and three cases |
+| MIT_LNS_Report_samples.pdf | 10 report samples, one page each |
+| lns-awards-invented.csv | The 64 invented awards behind the money pages |
+| DATA_DICTIONARY.md | Every column and measure, with its meaning |
+| LICENSE.txt | Copyright and what is allowed |
+| README.md | This file |
+
+## Pages
+
+Home, The brief, Awards, Budget, Forecasts, People, Space, Compliance, Strategy, Responsible AI, First year, Dashboard, KPIs, Reports, Researcher view, Job description, Peer labs, Portfolio, RACI and escalation, Decisions, Connected tools.
+
+## Above and beyond the job description
+
+The posting does not ask for these pages. They show other skills I can bring.
+
+| Page | What it is | Skill |
+|---|---|---|
+| Peer labs | The lab as MIT describes it, and five others like it | Research and synthesis |
+| Portfolio | 12 programs and projects, ranked against staff time and cost | Portfolio management |
+| Operating model | Who does what, and when a problem goes up | Organization design |
+| Decisions | Six hard situations, with options and the words I would use | Judgment and diplomacy |
+| Connected tools | How Jira, Asana, Monday.com, Trello and Slack would link to agents | Systems integration and AI agents |
+
+## Where each duty is shown
+
+| Duty in the job description | Page |
+|---|---|
+| Build a respectful, inclusive culture | Strategy |
+| Lead operations and strategy with the Faculty Director | Dashboard |
+| Work with the Dean’s office and other units | Strategy |
+| Lead change, and communicate it well | Strategy |
+| Build support for new ideas | Strategy |
+| Hold regular staff meetings | Strategy |
+| Lead new finance, payroll and personnel systems | Strategy |
+| Use AI and agents responsibly, under MIT’s data rules | Responsible AI |
+| Oversee human resources for the lab | People |
+| Set a staffing vision and plan | People |
+| Keep a positive place to work | People |
+| Support faculty who hold administrative roles | Researcher view |
+| Give people the space, tools and training they need | Space |
+| Balance workload | People |
+| Set shared goals for staff and faculty | People |
+| Give staff a voice on equity and belonging | People |
+| Recruit and keep good people | People |
+| Recognize good work | People |
+| Handle personnel issues | People |
+| Speak up for staff | People |
+| Develop staff | People |
+| Oversee accounts, research administration and student funding | Awards |
+| Set financial strategy | Budget |
+| Meet audit and regulatory rules | Budget |
+| Build the annual operating budget | Budget |
+| Prepare reports and projections | Forecasts |
+| Advise on trade-offs | Budget |
+| Report on finances regularly | Reports |
+| Take part in MIT finance initiatives | Strategy |
+| Oversee facilities and changes to space | Space |
+| Run space audits and safety work | Space |
+| Manage the space MIT assigns | Space |
+| Plan space for the long range | Space |
+| Lead outside activities reporting and required training | Compliance |
+| Put new policies in place | Compliance |
+| Support the Faculty Director on compliance | The brief |
+| Advise faculty and staff | Responsible AI |
+| Know the laws and rules | Compliance |
+| Sort and share MIT changes | Compliance |
+
+## Requirements
+
+| Requirement | Where | Evidence |
+|---|---|---|
+| A bachelor’s degree | In my career profile | I hold a B.A. |
+| Seven years in management at a university or in research administration | In my career profile | Associate Director at UAMS for eight years, then Assistant Director at Phillips Academy |
+| Supervising, recruiting and reviewing staff | In my career profile | Three staff at UAMS and three at Phillips Academy. Not yet a team of twelve |
+| Finance and HR systems, databases and spreadsheets | In my career profile | Raiser’s Edge, Ellucian Advance and Agilon, and a records pilot at Harvard FAS |
+| Accounting principles | In my career profile | Monthly ledger reconciliation across two foundations |
+| Administration with federal, corporate and foundation sponsors | In my career profile | Grant budgets, salary splits and sponsor reports, as a program specialist at UAMS |
+| Master’s degree (preferred) | A gap, said plainly | I do not hold one |
+| MIT systems: SAP, Kuali Coeus, Roles Database (preferred) | A gap, said plainly | I have not used them. I have learned three other record systems at work |
+| Agentic AI and its responsible use (preferred) | Shown in this sample | Agents with a person in charge, a policy finder and connected tools |
+
+## Forecasts
+
+The page holds year-end spending, renewal odds, award watch. Each has a model card on the Forecasts page.
+
+- Year-end spending was checked against two past years. It missed by 0.7% on average. "Same as last year" missed by 2.2%.
+- The renewal odds are my guess and are not checked. There is no history to test them against.
+- Middle result for next year: base case $27.98M, downside case $26.34M, stress case $23.71M.
+
+## Sources
+
+- https://coi.mit.edu/conflicts-commitment-coc-opa/outside-professional-activities-opa-guidance
+- https://cyclotron.tamu.edu/
+- https://developer.monday.com/api-reference/docs/mondaycom-mcp
+- https://developers.asana.com/docs/using-asanas-mcp-server
+- https://docs.slack.dev/ai/slack-mcp-server/
+- https://ehs.mit.edu/lab-research-program/inspections-level-i-and-level-ii/
+- https://ist.mit.edu/ai-guidance
+- https://physics.mit.edu/wp-content/uploads/2024/09/2024-Physics-Finance-Policies.pdf
+- https://policies.mit.edu/node/386
+- https://ras.mit.edu/facilities-and-administrative-fa-rates
+- https://support.atlassian.com/atlassian-rovo-mcp-server/docs/supported-tools/
+- https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/
+- https://tunl.duke.edu/about
+- https://vpf.mit.edu/close-out-a-sponsored-account
+- https://web.mit.edu/lns/about/letter.html
+- https://web.mit.edu/lns/about/welcome.html
+- https://web.mit.edu/lns/research/
+- https://wlab.yale.edu/about
+- https://www.classe.cornell.edu/about/people
+- https://www.npl.washington.edu/cenpa/about
+
+## Checks run
+
+Last run: December 30, 2026.
+
+- 120 tool tests pass: every slider, tick box, tab and stage, the budget and forecast totals, the policy finder, the file box, the connected-tools run and the ten-stop tour.
+- All 21 pages load at 320, 360, 390, 768, 1024 and 1280 pixels wide with no script errors and nothing cut off.
+- All 223 popups open. Every index entry and duty opens a page, and all 29 questions answer.
+- Text contrast was measured on every page and popup at 1280 pixels, and on the career profile. All text meets 4.5 to 1, or 3 to 1 for large text. Text inside drawn charts was checked by eye only.
+- Keyboard: focus rings show, and a popup opens, holds focus and closes with Escape.
+- The report PDF has 10 pages and the brief has 2.
+- All 20 source links answered on December 30, 2026.
+- Not tested: Safari, Firefox and a screen reader.
+
+## What is my judgment, not fact
+
+- The who-does-what chart, the three goals, the project gates and the three cases are proposals.
+- Renewal chances, staff days, project costs and option scores are my estimates.
+- The 3%, 15% and 30-day limits are my own working rules. MIT and each sponsor set the real ones.
+- A staff day is the invented staff budget divided by twelve people and 230 days.
+
+## Version notes
+
+- 1.0, December 30, 2026. First version.
+
+## Copyright and license
+
+© 2026 Narissara Khomkhai. All rights reserved. See LICENSE.txt: you may read and print it to assess the application; reuse needs written permission.
