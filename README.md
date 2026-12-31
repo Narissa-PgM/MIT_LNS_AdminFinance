@@ -102,6 +102,8 @@ The page holds year-end spending, renewal odds, award watch, run-out date. Each 
 ## Sources
 
 - https://airc.nist.gov/airmf-resources/airmf/5-sec-core/
+- https://bdto.mit.edu/momentum/faqs
+- https://bdto.mit.edu/momentum/timeline
 - https://coi.mit.edu/conflicts-commitment-coc-opa/outside-professional-activities-opa-guidance
 - https://cyclotron.tamu.edu/
 - https://developer.monday.com/api-reference/docs/mondaycom-mcp
@@ -110,10 +112,13 @@ The page holds year-end spending, renewal odds, award watch, run-out date. Each 
 - https://ehs.mit.edu/lab-research-program/inspections-level-i-and-level-ii/
 - https://facultygovernance.mit.edu/sites/default/files/2024_QoL_Major_Takeaways_AdministrativeStaffMeeting.pdf
 - https://infoprotect.mit.edu/risk-classifications/
+- https://ischo.mit.edu/maintainextend-your-visa-status/extending-your-stay-changing-status-and-future-appointments
 - https://ist.mit.edu/ai-guidance
 - https://news.mit.edu/2026/jesse-thaler-named-director-laboratory-nuclear-science-0707
 - https://physics.mit.edu/wp-content/uploads/2024/09/2024-Physics-Finance-Policies.pdf
 - https://policies.mit.edu/node/386
+- https://policies.mit.edu/policies-procedures/50-research-appointments/53-academic-research-staff-appointments
+- https://president.mit.edu/writing-speeches/video-transcript-message-president-kornbluth-about-funding-and-talent-pipeline
 - https://ras.mit.edu/facilities-and-administrative-fa-rates
 - https://research.mit.edu/security-integrity-and-compliance/export-control/export-control-and-scholarly-activities/international-shipping
 - https://research.mit.edu/security-integrity-and-compliance/export-control/export-control-and-scholarly-activities/organizing-mit-workshop-or-conference
@@ -130,15 +135,15 @@ The page holds year-end spending, renewal odds, award watch, run-out date. Each 
 
 ## Checks run
 
-Last run: December 30, 2026.
+Last run: December 31, 2026.
 
-- 180 tool tests pass: every slider, tick box, tab and stage, the budget and forecast totals, the policy finder, the file box, the connected-tools run and the ten-stop tour.
+- 193 tool tests pass: every slider, tick box, tab and stage, the budget and forecast totals, the policy finder, the file box, the connected-tools run and the ten-stop tour.
 - All 23 pages load at 320, 360, 390, 768, 1024 and 1280 pixels wide with no script errors and nothing cut off.
-- All 270 popups open. Every index entry and duty opens a page, and all 40 questions answer.
+- All 283 popups open. Every index entry and duty opens a page, and all 43 questions answer.
 - Text contrast was measured on every page and popup at 1280 pixels, and on the career profile. All text meets 4.5 to 1, or 3 to 1 for large text. Text inside drawn charts was checked by eye only.
 - Keyboard: focus rings show, and a popup opens, holds focus and closes with Escape.
 - The report PDF has 18 pages and the brief has 2.
-- All 20 source links answered on December 30, 2026.
+- All 31 source links answered on December 31, 2026. The calendar file was checked against the format rules, not opened in Outlook or Google Calendar.
 - Not tested: Safari, Firefox and a screen reader.
 
 ## What is my judgment, not fact
@@ -152,6 +157,7 @@ Last run: December 30, 2026.
 
 ## Version notes
 
+- 1.5, December 31, 2026. Added MIT's Momentum project (SAP to Oracle Cloud), a test of a smaller budget, one list of ten risks with early signs, appointments by the day to decide, written steps for the four tasks with no backup, and a calendar file. The budget chart now shows the February decision, as the reports do.
 - 1.4, December 30, 2026. Reports rebuilt: 18, for seven kinds of reader, in five rhythms, with who sees what. New Communications page: four plans and 13 email drafts, plus one draft for each award and room that needs a talk. Room popups give the reason first.
 - 1.3, December 30, 2026. The peer page no longer compares labs by size, because each counts people differently. Added a 13-week look at bridge money, run-out dates for awards, totals checked twice, the path behind each measure, and pass marks for an AI test. Sensitive cards now say they are invented.
 - 1.2, December 30, 2026. Added the new Faculty Director and what is next, work with other countries under MIT Export Control, events from start to finish, and what happens when a job opens.
