@@ -1318,5 +1318,7 @@ $('#ask-chips').innerHTML=CHIPS.map(i=>`<button data-aq="${i}">${QA[i].q}</butto
 $('#ask-btn').innerHTML=`Ask · what needs attention <b>${lnc('urg')}</b>`;
 let told=false;$('#ask-btn').addEventListener('click',()=>{if(!told){told=true;say('bot',attention()+`<p class="al">${lnk('agent','Let the agent prepare these')}</p>`)}});
 new MutationObserver(()=>{const a=$(`nav a[href="#${XK[0]}"]`);if(a&&!$('nav .nvs'))a.insertAdjacentHTML('beforebegin','<span class="nvb"></span><span class="nvs">Above and beyond</span>')}).observe($('nav'),{childList:true,subtree:true});
+/* a link to the page that is already open: close what covers it and go to its top */
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const h=LOC.hash.slice(1);if(a.getAttribute('href').slice(1)!==(PG[h]?h:'home'))return;e.preventDefault();const d=$('#dlg');d.open&&d.close();scrollTo(0,0)});
 addEventListener('hashchange',()=>{Object.values(STG).forEach(s=>{clearInterval(s.t);s.t=0});draw();if(tour>=0){const i=TOUR.findIndex(s=>s[0]==(LOC.hash.slice(1)||'home'));if(i>=0)tour=i}tourBar()});draw();tourBar();
 </script></body></html>
