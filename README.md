@@ -160,6 +160,7 @@ Last run: December 31, 2026.
 
 ## Version notes
 
+- 1.9, January 1, 2027. Links now work in a preview panel as well as on the website, and every popup on the career profile opens at its top.
 - 1.8, December 31, 2026. Charts redrawn so that no picture says more or less than its number: budget lines are drawn to one full scale, room places share one scale, counts are one square each, and the award cost strip is as wide as its amounts.
 - 1.7, December 31, 2026. The sample now runs on today’s date in Boston, shown at the top of each page. Invented dates move with it. MIT’s own dates, such as the March 1 salary certification, do not. After February 19, 2027 it stays on that day and says "Sample day". The PDFs and the data file stay as of December 30, 2026. New page, *How it works*: six ways in, three layers and three uses, in one moving picture. Urgent steps now follow my 14-day rule, and the due list no longer shows the same decision twice.
 - 1.6, December 31, 2026. Agent desk added: an agent does four jobs from start to finish inside the page, changes its plan when the facts change, checks its own drafts and stops for a yes. It follows written rules and calls no AI service.
